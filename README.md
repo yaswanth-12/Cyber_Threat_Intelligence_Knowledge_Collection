@@ -31,6 +31,7 @@
 7. ThreatConnect - https://threatconnect.com/, https://threatconnect.readme.io/reference/introduction (API Docs)
 8. Rapid7 - https://www.rapid7.com/db/, https://extensions.rapid7.com/extension/python-3-script (Python Extension)
 9. Hudson Rock - https://www.hudsonrock.com/threat-intelligence-cybercrime-tools, https://cavalier.hudsonrock.com/docs (API Docs)
+10. Dark Radar - https://darkradar.com/reports, https://darkradar.com/docs/free-api (API Docs)
 
 
 ### Tasks:
